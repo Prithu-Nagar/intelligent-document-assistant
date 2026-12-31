@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.sqlite3
+.pytest_cache/
+.ruff_cache/
+benchmark/results/*.json
+uploads/
+
+# frontend
+node_modules/
+dist/
